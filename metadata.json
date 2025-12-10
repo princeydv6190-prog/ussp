@@ -1,0 +1,7 @@
+{
+  "name": "USS HRMS",
+  "description": "A comprehensive Human Resource Management System for employees and administrators.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
